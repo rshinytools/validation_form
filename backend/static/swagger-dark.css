@@ -1,0 +1,179 @@
+/* Dark Theme for FastAPI Swagger UI */
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+  }
+
+  .swagger-ui {
+    filter: invert(88%) hue-rotate(180deg);
+  }
+
+  .swagger-ui .scheme-container {
+    background: #252525;
+    box-shadow: 0 1px 2px 0 rgba(255, 255, 255, 0.15);
+  }
+
+  .swagger-ui .topbar {
+    background-color: #2d3748 !important;
+    border-bottom: 1px solid #4a5568;
+  }
+
+  .swagger-ui .info {
+    background: #1a202c;
+  }
+
+  .swagger-ui .opblock-tag {
+    border-bottom: 1px solid #4a5568;
+    color: #e2e8f0;
+  }
+
+  .swagger-ui .opblock {
+    background: #2d3748;
+    border: 1px solid #4a5568;
+  }
+
+  .swagger-ui .opblock .opblock-summary-description {
+    color: #cbd5e0;
+  }
+
+  .swagger-ui .btn {
+    background: #4299e1;
+    color: white;
+  }
+
+  .swagger-ui .btn:hover {
+    background: #3182ce;
+  }
+
+  .swagger-ui table thead tr td,
+  .swagger-ui table thead tr th {
+    background: #2d3748;
+    color: #e2e8f0;
+    border-bottom: 1px solid #4a5568;
+  }
+
+  .swagger-ui .parameter__name {
+    color: #90cdf4;
+  }
+
+  .swagger-ui .parameter__type {
+    color: #f6ad55;
+  }
+
+  .swagger-ui .model-box {
+    background: #2d3748;
+    border: 1px solid #4a5568;
+  }
+
+  .swagger-ui .model {
+    color: #e2e8f0;
+  }
+
+  .swagger-ui .prop-type {
+    color: #9f7aea;
+  }
+
+  .swagger-ui .response-col_status {
+    color: #68d391;
+  }
+
+  .swagger-ui textarea {
+    background: #2d3748;
+    color: #e2e8f0;
+    border: 1px solid #4a5568;
+  }
+
+  .swagger-ui input[type=text] {
+    background: #2d3748;
+    color: #e2e8f0;
+    border: 1px solid #4a5568;
+  }
+
+  .swagger-ui select {
+    background: #2d3748;
+    color: #e2e8f0;
+    border: 1px solid #4a5568;
+  }
+}
+
+/* Force Dark Theme (Always On) */
+.swagger-ui-dark {
+  background-color: #1a1a1a !important;
+  color: #e0e0e0 !important;
+}
+
+.swagger-ui-dark .swagger-ui {
+  filter: none;
+}
+
+.swagger-ui-dark .topbar {
+  background: linear-gradient(90deg, #2563eb 0%, #7c3aed 100%) !important;
+}
+
+.swagger-ui-dark .info .title {
+  color: #e2e8f0 !important;
+}
+
+.swagger-ui-dark .scheme-container {
+  background: #2d3748;
+}
+
+.swagger-ui-dark .opblock {
+  background: #374151;
+  border-color: #4b5563;
+}
+
+.swagger-ui-dark .opblock-tag {
+  color: #f3f4f6;
+  border-bottom-color: #4b5563;
+}
+
+.swagger-ui-dark .opblock-summary-description {
+  color: #d1d5db;
+}
+
+.swagger-ui-dark .parameter__name {
+  color: #60a5fa;
+}
+
+.swagger-ui-dark .parameter__type {
+  color: #fbbf24;
+}
+
+.swagger-ui-dark .btn {
+  background: #3b82f6 !important;
+  color: white !important;
+  border-color: #2563eb !important;
+}
+
+.swagger-ui-dark .btn:hover {
+  background: #2563eb !important;
+}
+
+.swagger-ui-dark input,
+.swagger-ui-dark textarea,
+.swagger-ui-dark select {
+  background: #1f2937 !important;
+  color: #f3f4f6 !important;
+  border-color: #4b5563 !important;
+}
+
+.swagger-ui-dark .model-box {
+  background: #374151;
+  border-color: #4b5563;
+}
+
+.swagger-ui-dark .model {
+  color: #f3f4f6;
+}
+
+.swagger-ui-dark table thead tr {
+  background: #374151 !important;
+  border-color: #4b5563 !important;
+}
+
+.swagger-ui-dark table thead tr th {
+  color: #f3f4f6 !important;
+}
